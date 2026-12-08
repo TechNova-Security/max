@@ -24,8 +24,8 @@
             <!-- Header -->
             <header class="max__header">
                 <div>
-                    <span class="max__greeting">Explore T-Bills</span>
-                    <h2>Diversify your portfolio with short-term T-Bills</h2>
+                    <span class="max__greeting">Welcome Phill</span>
+                    <h2>Diversify your portfolio with short-term</h2>
                 </div>
                 <div class="max__profile">
                     <i class="fa-regular fa-bell"></i>
@@ -41,8 +41,8 @@
 
             <!-- Tabs -->
             <div class="max__tabs">
-                <button class="active">Bonds & SDIs</button>
-                <button>FDs</button>
+                <button class="active">Bonds</button>
+                <!-- <button>FDs</button> -->
             </div>
 
             <!-- Categories -->
@@ -53,39 +53,333 @@
                 </div>
 
                 <div class="max__categories">
-                    <div class="max__category">
-                        <span><i class="fa-solid fa-file-invoice-dollar"></i></span>
-                        <p>Additional<br>Returns</p>
-                    </div>
+
 
                     <div class="max__category">
                         <span><i class="fa-solid fa-chart-line"></i></span>
                         <p>More Than<br>12.5%</p>
                     </div>
 
-                    <div class="max__category">
-                        <span><i class="fa-solid fa-calendar-days"></i></span>
-                        <p>Short<br>Tenure</p>
-                    </div>
+
 
                     <div class="max__category">
                         <span><i class="fa-solid fa-coins"></i></span>
                         <p>Gold<br>Bonds</p>
                     </div>
 
+
+
+
+                    <!-- CATEGORY -->
                     <div class="max__category">
-                        <span><i class="fa-solid fa-landmark"></i></span>
-                        <p>Govt &<br>State</p>
+                        <a href="#bondModal" data-bs-toggle="modal" data-bs-target="#bondModal">
+                            <span><i class="fa-solid fa-landmark"></i></span>
+                            <p>Govt &<br>Cheque Bond</p>
+                        </a>
                     </div>
 
-                    <div class="max__category">
-                        <span><i class="fa-solid fa-arrow-trend-up"></i></span>
-                        <p>A+ &<br>Above</p>
+
+                    <!-- BOND MODAL -->
+                    <div class="modal fade max__bond_modal" id="bondModal" tabindex="-1" aria-hidden="true">
+
+                        <div class="modal-dialog modal-dialog-centered">
+                            <div class="modal-content">
+
+                                <!-- HEADER -->
+                                <div class="modal-header">
+                                    <div>
+                                        <h5 class="modal-title">Govt & Cheque Bond</h5>
+                                        <p>Complete your details to continue</p>
+                                    </div>
+
+                                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                                </div>
+
+
+                                <!-- BODY -->
+                                <div class="modal-body max__bond_body">
+
+                                    <!-- CSS TOGGLE -->
+                                    <input type="checkbox" id="bondStatusToggle" class="max__status_toggle">
+
+
+                                    <!-- FORM SCREEN -->
+                                    <div class="max__bond_form">
+
+                                        <div class="max__bond_icon">
+                                            <i class="fa-solid fa-building-columns"></i>
+                                        </div>
+
+                                        <h4>Get Started with Bonds</h4>
+
+                                        <p class="max__subtitle">
+                                            Please enter your details to continue.
+                                        </p>
+
+                                        <!-- NO FORM SUBMIT / NO PAGE RELOAD -->
+
+                                        <div class="max__form_group">
+                                            <label for="bondFullname">Full Name</label>
+                                            <input type="text" id="bondFullname" class="form-control"
+                                                placeholder="Enter your full name">
+                                        </div>
+
+                                        <div class="max__form_group">
+                                            <label for="bondEmail">Email Address</label>
+                                            <input type="email" id="bondEmail" class="form-control"
+                                                placeholder="Enter your email">
+                                        </div>
+
+                                        <div class="max__form_group">
+                                            <label for="bondPhone">Mobile Number</label>
+                                            <div class="max__phone_group">
+                                                <span class="max__country_code">
+                                                    US +1
+                                                </span>
+
+                                                <input type="tel" id="bondPhone" class="form-control"
+                                                    placeholder="Enter mobile number" maxlength="10" inputmode="numeric"
+                                                    pattern="[0-9]{10}" required>
+                                            </div>
+                                        </div>
+
+                                        <!-- LABEL INSTEAD OF SUBMIT BUTTON -->
+                                        <label for="bondStatusToggle" class="max__submit_btn">
+                                            Submit Details
+                                            <i class="fa-solid fa-arrow-right"></i>
+                                        </label>
+
+                                    </div>
+
+
+                                    <!-- SUCCESS SCREEN -->
+                                    <div class="max__bond_success">
+
+                                        <div class="max__success_icon">
+                                            <i class="fa-solid fa-check"></i>
+                                        </div>
+
+                                        <h4>Congratulations!</h4>
+
+                                        <p class="max__subtitle">
+                                            Your details have been received successfully.
+                                        </p>
+
+                                        <!-- BALANCE CARD -->
+                                        <div class="max__balance_card">
+
+                                            <div class="max__balance_heading">
+                                                <span>Account Balance Status</span>
+                                                <i class="fa-solid fa-shield-halved"></i>
+                                            </div>
+
+                                            <h2 class="d-flex align-items-center gap-2 justify-space-between">
+                                                <div> <i class="fa-solid fa-circle-check"></i>
+                                                    Account Balance:
+                                                </div>
+
+                                                <p class="mb-0">$21000</p>
+                                            </h2>
+
+                                            <div class="max__balance_divider">
+
+                                            </div>
+
+                                            <!-- LOCK DETAILS -->
+                                            <div class="max__lock_info">
+
+                                                <div class="max__lock_icon">
+                                                    <i class="fa-solid fa-lock"></i>
+                                                </div>
+
+                                                <div class="max__lock_content">
+                                                    <h5>2 Months Lock-in Period</h5>
+                                                    <p>Investment status</p>
+                                                </div>
+
+                                                <span class="max__active_badge">
+                                                    Active
+                                                </span>
+
+                                            </div>
+
+                                        </div>
+
+                                        <!-- MESSAGE -->
+                                        <div class="max__success_message">
+                                            <i class="fa-solid fa-circle-info"></i>
+                                            Your details have been received successfully.
+                                        </div>
+
+                                        <button type="button" class="max__submit_btn" data-bs-dismiss="modal">
+                                            Done
+                                            <i class="fa-solid fa-check"></i>
+                                        </button>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </div>
                     </div>
 
+
+
+
+
+
+
+
                     <div class="max__category">
-                        <span><i class="fa-solid fa-fire"></i></span>
-                        <p>Trending<br>5</p>
+                        <a href="#bondModalcheck" data-bs-toggle="modal" data-bs-target="#bondModalcheck">
+                            <span><i class="fa-solid fa-dollar-sign"></i></span>
+                            <p>Cash App<br>Bitcoin Bond</p>
+                        </a>
+                    </div>
+
+                    <div class="modal fade max__bond_modal" id="bondModalcheck" tabindex="-1" aria-hidden="true">
+
+                        <div class="modal-dialog modal-dialog-centered">
+                            <div class="modal-content">
+
+                                <!-- HEADER -->
+                                <div class="modal-header">
+                                    <div>
+                                        <h5 class="modal-title">Govt & Bitcoin Bond</h5>
+                                        <p>Complete your details to continue</p>
+                                    </div>
+
+                                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                                </div>
+
+
+                                <!-- BODY -->
+                                <div class="modal-body max__bond_body">
+
+                                    <!-- CSS TOGGLE -->
+                                    <input type="checkbox" id="bondStatusTogglecheck" class="max__status_toggle">
+
+
+                                    <!-- FORM SCREEN -->
+                                    <div class="max__bond_form">
+
+                                        <div class="max__bond_icon">
+                                            <i class="fa-solid fa-building-columns"></i>
+                                        </div>
+
+                                        <h4>Get Started with Bonds</h4>
+
+                                        <p class="max__subtitle">
+                                            Please enter your details to continue.
+                                        </p>
+
+                                        <!-- NO FORM SUBMIT / NO PAGE RELOAD -->
+
+                                        <div class="max__form_group">
+                                            <label for="bondFullname">Full Name</label>
+                                            <input type="text" id="bondFullname" class="form-control"
+                                                placeholder="Enter your full name">
+                                        </div>
+
+                                        <div class="max__form_group">
+                                            <label for="bondEmail">Email Address</label>
+                                            <input type="email" id="bondEmail" class="form-control"
+                                                placeholder="Enter your email">
+                                        </div>
+
+                                        <div class="max__form_group">
+                                            <label for="bondPhone">Mobile Number</label>
+                                            <div class="max__phone_group">
+                                                <span class="max__country_code">
+                                                    US +1
+                                                </span>
+
+                                                <input type="tel" id="bondPhone" class="form-control"
+                                                    placeholder="Enter mobile number" maxlength="10" inputmode="numeric"
+                                                    pattern="[0-9]{10}" required>
+                                            </div>
+                                        </div>
+
+                                        <!-- LABEL INSTEAD OF SUBMIT BUTTON -->
+                                        <label for="bondStatusTogglecheck" class="max__submit_btn">
+                                            Submit Details
+                                            <i class="fa-solid fa-arrow-right"></i>
+                                        </label>
+
+                                    </div>
+
+
+                                    <!-- SUCCESS SCREEN -->
+                                    <div class="max__bond_success">
+
+                                        <div class="max__success_icon">
+                                            <i class="fa-solid fa-check"></i>
+                                        </div>
+
+                                        <h4>Congratulations!</h4>
+
+                                        <p class="max__subtitle">
+                                            Your details have been received successfully.
+                                        </p>
+
+                                        <!-- BALANCE CARD -->
+                                        <div class="max__balance_card">
+
+                                            <div class="max__balance_heading">
+                                                <span>Account Balance Status</span>
+                                                <i class="fa-solid fa-shield-halved"></i>
+                                            </div>
+
+                                            <h2 class="d-flex align-items-center gap-2 justify-space-between">
+                                                <div> <i class="fa-solid fa-circle-check"></i>
+                                                    Account Balance:
+                                                </div>
+
+                                                <p class="mb-0">$21000</p>
+                                            </h2>
+
+                                            <div class="max__balance_divider">
+
+                                            </div>
+
+                                            <!-- LOCK DETAILS -->
+                                            <div class="max__lock_info">
+
+                                                <div class="max__lock_icon">
+                                                    <i class="fa-solid fa-lock"></i>
+                                                </div>
+
+                                                <div class="max__lock_content">
+                                                    <h5>2 Months Lock-in Period</h5>
+                                                    <p>Investment status</p>
+                                                </div>
+
+                                                <span class="max__active_badge">
+                                                    Active
+                                                </span>
+
+                                            </div>
+
+                                        </div>
+
+                                        <!-- MESSAGE -->
+                                        <div class="max__success_message">
+                                            <i class="fa-solid fa-circle-info"></i>
+                                            Your details have been received successfully.
+                                        </div>
+
+                                        <button type="button" class="max__submit_btn" data-bs-dismiss="modal">
+                                            Done
+                                            <i class="fa-solid fa-check"></i>
+                                        </button>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </div>
                     </div>
 
                     <div class="max__category">
@@ -126,15 +420,15 @@
                             <strong>7 Months</strong>
                             <span>Tenure</span>
                         </div>
-                        <div>
+                        <!-- <div>
                             <strong>₹97</strong>
                             <span>Starts at</span>
-                        </div>
+                        </div> -->
                     </div>
 
                     <div class="max__card-tags">
                         <span>Sell Anytime</span>
-                        <span>Issued by RBI</span>
+                        <span>Issued by Treasury Bond</span>
                     </div>
 
                     <div class="max__card-footer">
