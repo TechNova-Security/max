@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>US Treasury Bond Account</title>
+    <link rel="stylesheet" href="./assets/scss/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+
+
+
+    <section class="max__feture___">
+        <div class="max__dashboard">
+
+            <!-- Header -->
+            <header class="max__header">
+                <div>
+                    <span class="max__greeting">Explore T-Bills</span>
+                    <h2>Diversify your portfolio with short-term T-Bills</h2>
+                </div>
+                <div class="max__profile">
+                    <i class="fa-regular fa-bell"></i>
+                </div>
+            </header>
+
+            <!-- Search -->
+            <div class="max__search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" placeholder="Search by Name, ISIN, Category">
+                <i class="fa-solid fa-sliders"></i>
+            </div>
+
+            <!-- Tabs -->
+            <div class="max__tabs">
+                <button class="active">Bonds & SDIs</button>
+                <button>FDs</button>
+            </div>
+
+            <!-- Categories -->
+            <div class="max__section">
+                <div class="max__section-heading">
+                    <h3>Categories</h3>
+                    <a href="#">View All <i class="fa-solid fa-chevron-right"></i></a>
+                </div>
+
+                <div class="max__categories">
+                    <div class="max__category">
+                        <span><i class="fa-solid fa-file-invoice-dollar"></i></span>
+                        <p>Additional<br>Returns</p>
+                    </div>
+
+                    <div class="max__category">
+                        <span><i class="fa-solid fa-chart-line"></i></span>
+                        <p>More Than<br>12.5%</p>
+                    </div>
+
+                    <div class="max__category">
+                        <span><i class="fa-solid fa-calendar-days"></i></span>
+                        <p>Short<br>Tenure</p>
+                    </div>
+
+                    <div class="max__category">
+                        <span><i class="fa-solid fa-coins"></i></span>
+                        <p>Gold<br>Bonds</p>
+                    </div>
+
+                    <div class="max__category">
+                        <span><i class="fa-solid fa-landmark"></i></span>
+                        <p>Govt &<br>State</p>
+                    </div>
+
+                    <div class="max__category">
+                        <span><i class="fa-solid fa-arrow-trend-up"></i></span>
+                        <p>A+ &<br>Above</p>
+                    </div>
+
+                    <div class="max__category">
+                        <span><i class="fa-solid fa-fire"></i></span>
+                        <p>Trending<br>5</p>
+                    </div>
+
+                    <div class="max__category">
+                        <span><i class="fa-solid fa-layer-group"></i></span>
+                        <p>View All</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Newly Launched -->
+            <div class="max__section max__launched">
+                <div class="max__section-heading">
+                    <h3>Newly Launched</h3>
+                    <a href="#">View All <i class="fa-solid fa-chevron-right"></i></a>
+                </div>
+
+                <div class="max__investment-card">
+
+                    <div class="max__card-top">
+                        <div class="max__issuer">
+                            <div class="max__issuer-icon">
+                                <i class="fa-solid fa-building-columns"></i>
+                            </div>
+                            <div>
+                                <h4>Treasury Bill</h4>
+                                <span>Government Security</span>
+                            </div>
+                        </div>
+                        <span class="max__tag">Sovereign</span>
+                    </div>
+
+                    <div class="max__card-details">
+                        <div>
+                            <strong>5.25%</strong>
+                            <span>YTM</span>
+                        </div>
+                        <div>
+                            <strong>7 Months</strong>
+                            <span>Tenure</span>
+                        </div>
+                        <div>
+                            <strong>₹97</strong>
+                            <span>Starts at</span>
+                        </div>
+                    </div>
+
+                    <div class="max__card-tags">
+                        <span>Sell Anytime</span>
+                        <span>Issued by RBI</span>
+                    </div>
+
+                    <div class="max__card-footer">
+                        <span>View Investment Details</span>
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Bottom Navigation -->
+            <nav class="max__bottom-nav">
+                <a href="#" class="active">
+                    <i class="fa-solid fa-chart-pie"></i>
+                    <span>Invest</span>
+                </a>
+                <a href="#">
+                    <i class="fa-solid fa-binoculars"></i>
+                    <span>Indie</span>
+                </a>
+                <a href="#">
+                    <i class="fa-solid fa-gift"></i>
+                    <span>Referral</span>
+                </a>
+                <a href="#">
+                    <i class="fa-regular fa-user"></i>
+                    <span>Portfolio</span>
+                </a>
+            </nav>
+
+        </div>
+    </section>
+
+
+    <script>
+        function togglePassword() {
+            const password = document.getElementById("password");
+            const eyeIcon = document.getElementById("eyeIcon");
+
+            if (password.type === "password") {
+                password.type = "text";
+                eyeIcon.innerHTML = `
+        <path d="M3 3l18 18"/>
+        <path d="M10.6 10.6a2 2 0 0 0 2.8 2.8"/>
+        <path d="M9.9 5.2A11 11 0 0 1 12 5c6.5 0 10 7 10 7a16 16 0 0 1-3 3.8"/>
+        <path d="M6.6 6.6C3.6 8.5 2 12 2 12s3.5 7 10 7c1.5 0 2.8-.4 4-1"/>
+      `;
+            } else {
+                password.type = "password";
+                eyeIcon.innerHTML = `
+        <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/>
+        <circle cx="12" cy="12" r="3"/>
+      `;
+            }
+        }
+    </script>
+
+    <script src="./assets/mainjs/main.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+
+</body>
+
+</html>
